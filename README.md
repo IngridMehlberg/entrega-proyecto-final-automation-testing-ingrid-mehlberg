@@ -50,37 +50,38 @@ Las pruebas se realizaron utilizando la API de JSONPlaceholder y la librería Re
 ## Estructura del proyecto
 
 ```text
-proyecto-final-automation-testing/
+entrega-proyecto-final-automation-testing-ingrid-mehlberg/
 │
 ├── datos/
-│   └── usuarios_login.csv          # Datos para las pruebas de login
-│
-├── logs/
-│   └── suite.log                   # Registro de ejecución de las pruebas
+│   └── usuarios_login.csv
 │
 ├── pages/
 │   ├── __init__.py
-│   ├── login_page.py               # Página de inicio de sesión
-│   ├── inventory_page.py           # Página del catálogo de productos
-│   └── cart_page.py                # Página del carrito de compras
+│   ├── login_page.py
+│   ├── inventory_page.py
+│   └── cart_page.py
 │
 ├── reports/
-│   ├── screens/                    # Capturas de pantalla ante fallos
-│   └── reporte_final.html          # Reporte de ejecución
+│   ├── screens/
+│   ├── reporte.html
+│   └── reporte_final.html
 │
 ├── tests/
 │   ├── __init__.py
-│   ├── test_saucedemo.py            # Pruebas de interfaz de usuario
-│   └── test_api.py                  # Pruebas de API REST
+│   ├── test_api.py
+│   ├── test_saucedemo.py
+│   └── test_saucedemo_ui.py
 │
 ├── utils/
 │   ├── __init__.py
-│   └── logger.py                   # Configuración del logger
+│   ├── driver_setup.py
+│   └── logger.py
 │
-├── conftest.py                     # Fixtures y capturas ante fallos
-├── pytest.ini                      # Configuración de Pytest
-├── requirements.txt                # Dependencias del proyecto
-└── README.md                       # Documentación del proyecto
+├── .gitignore
+├── conftest.py
+├── pytest.ini
+├── README.md
+└── requirements.txt
 ```
 
 ---
